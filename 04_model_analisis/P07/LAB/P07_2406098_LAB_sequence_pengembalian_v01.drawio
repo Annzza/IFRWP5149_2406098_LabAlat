@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="seq" name="Sequence">
-        <mxGraphModel dx="505" dy="307" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1204" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -127,13 +127,13 @@
                         <mxPoint x="355" y="151" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c35" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="2. menampilkan data peminjaman terpilih dan&lt;br&gt;statusnya">
+                <mxCell id="c35" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="2. menampilkan data peminjaman terpilih dan&lt;br&gt;statusnya">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="355" y="205" as="sourcePoint"/>
-                        <mxPoint x="115" y="205" as="targetPoint"/>
+                        <mxPoint x="110" y="205" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="3. mengonfirmasi alat yang kembali dan&lt;br&gt;jumlahnya">
+                <mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=0;" value="3. mengonfirmasi alat yang kembali dan&lt;br&gt;jumlahnya">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="115" y="259" as="sourcePoint"/>
                         <mxPoint x="355" y="259" as="targetPoint"/>
@@ -149,7 +149,7 @@
                         <mxPoint x="365" y="307" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c38" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="16. meminta petugas memeriksa kembali isian&lt;br&gt;sebelum penyimpanan">
+                <mxCell id="c38" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=open;endFill=0;entryX=0.153;entryY=0.797;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="c13" value="16. meminta petugas memeriksa kembali isian&lt;br&gt;sebelum penyimpanan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="355" y="435" as="sourcePoint"/>
                         <mxPoint x="115" y="435" as="targetPoint"/>
@@ -167,7 +167,7 @@
                         <mxPoint x="365" y="537" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c41" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="12. menolak pencatatan dan menampilkan status&lt;br&gt;peminjaman saat ini">
+                <mxCell id="c41" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=open;endFill=0;dashed=1;entryX=0.153;entryY=0.797;entryDx=0;entryDy=0;entryPerimeter=0;" target="c14" value="12. menolak pencatatan dan menampilkan status&lt;br&gt;peminjaman saat ini">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="355" y="663" as="sourcePoint"/>
                         <mxPoint x="115" y="663" as="targetPoint"/>
@@ -185,19 +185,19 @@
                         <mxPoint x="365" y="797" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c44" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="14. menandai kondisi pada data peralatan; pengembalian tetap dicatat tanpa denda">
+                <mxCell id="c44" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=0;" value="14. menandai kondisi pada data peralatan; pengembalian tetap dicatat tanpa denda">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="365" y="932" as="sourcePoint"/>
                         <mxPoint x="1105" y="932" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c45" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="7. menyimpan pencatatan pengembalian">
+                <mxCell id="c45" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=0;" value="7. menyimpan pencatatan pengembalian">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="115" y="993" as="sourcePoint"/>
                         <mxPoint x="355" y="993" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c46" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="8. catatPengembalian(): menyimpan tanggal&lt;br&gt;kembali dan kondisi">
+                <mxCell id="c46" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=0;flowAnimation=0;" value="8. catatPengembalian(): menyimpan tanggal&lt;br&gt;kembali dan kondisi">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="365" y="1047" as="sourcePoint"/>
                         <mxPoint x="605" y="1047" as="targetPoint"/>
@@ -221,10 +221,10 @@
                         <mxPoint x="355" y="1170" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c50" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=block;endFill=1;" value="10. menampilkan ringkasan pengembalian">
+                <mxCell id="c50" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="10. menampilkan ringkasan pengembalian">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="355" y="1211" as="sourcePoint"/>
-                        <mxPoint x="115" y="1211" as="targetPoint"/>
+                        <mxPoint x="110" y="1211" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
             </root>
